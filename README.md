@@ -101,10 +101,25 @@ Established a functional Windows Server 2025 Active Directory lab with centraliz
 The environment provides the foundation for additional projects involving Group Policy management, role-based access control, SMB network shares, PowerShell automation, and IT troubleshooting.
 
 
+
 ## Projects
 
 ### 1. Group Policy Configuration
-Configured a Group Policy Object (GPO) to automatically lock
-domain-joined Windows 11 workstations after 10 minutes of inactivity.
+Configured a GPO to automatically lock Windows 11
+workstations after 10 minutes of inactivity.
 
-[View Project Documentation](Group-Policy/README.md)
+[View Project](Group-Policy/README.md)
+
+### 2. Security Groups and File Sharing
+Implemented role-based access control using Active
+Directory security groups, NTFS permissions, and SMB
+network shares.
+
+[View Project](Security-Groups-and-File-Sharing/README.md)
+
+### 3. PowerShell Automation
+Automated the provisioning of 20 fictional student
+accounts using PowerShell and CSV imports.
+
+[View Project](PowerShell-Automation/README.md)
+  
