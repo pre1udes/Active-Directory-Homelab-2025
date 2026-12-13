@@ -99,3 +99,12 @@ gpresult /r
 Established a functional Windows Server 2025 Active Directory lab with centralized domain authentication, DNS services, organizational units, user accounts, and a domain-joined Windows 11 Enterprise workstation.
 
 The environment provides the foundation for additional projects involving Group Policy management, role-based access control, SMB network shares, PowerShell automation, and IT troubleshooting.
+
+
+## Projects
+
+### 1. Group Policy Configuration
+Configured a Group Policy Object (GPO) to automatically lock
+domain-joined Windows 11 workstations after 10 minutes of inactivity.
+
+[View Project Documentation](Group-Policy/README.md)
