@@ -67,9 +67,16 @@ To validate the configuration:
 Add screenshots demonstrating:
 
 - The GPO linked to the Workstations OU.
+<img width="1054" height="491" alt="GPM1" src="https://github.com/user-attachments/assets/dfcce25e-f0f3-4624-9c37-6d2d9034d217" />
+<img width="977" height="177" alt="image" src="https://github.com/user-attachments/assets/c458a61a-7ff0-4f69-a802-229b93052ae1" />
+
 - The configured Machine inactivity limit of 600 seconds.
+<img width="1099" height="562" alt="GPM3" src="https://github.com/user-attachments/assets/75d5acf8-f40f-4670-817b-8e7a3271a201" />
+
 - The Group Policy Results or `gpresult` output on PC01.
 - The registry value confirming the inactivity timeout.
+<img width="977" height="177" alt="GPM4" src="https://github.com/user-attachments/assets/d23dcb40-86ef-4c18-8d7b-d91e76cb9458" />
+
 
 ## Skills Demonstrated
 
